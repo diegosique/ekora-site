@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ekora.game",
+      "sha256_cert_fingerprints": [
+        "42:9D:A5:14:D8:38:54:44:29:9F:CC:70:62:6C:A1:43:02:6F:BD:D2:7A:B6:49:3B:A5:E0:79:3D:1F:89:12:91"
+      ]
+    }
+  }
+]
