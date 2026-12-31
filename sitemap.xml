@@ -1,1 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ekoragame.online/index.html</loc></url><url><loc>https://ekoragame.online/index-en.html</loc></url><url><loc>https://ekoragame.online/index-es.html</loc></url><url><loc>https://ekoragame.online/privacidade.html</loc></url><url><loc>https://ekoragame.online/termos.html</loc></url><url><loc>https://ekoragame.online/excluir-conta.html</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://ekoragame.online/</loc><xhtml:link rel="alternate" hreflang="pt-BR" href="https://ekoragame.online/"/><xhtml:link rel="alternate" hreflang="en-US" href="https://ekoragame.online/index-en.html"/><xhtml:link rel="alternate" hreflang="es-419" href="https://ekoragame.online/index-es.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ekoragame.online/"/></url>
+<url><loc>https://ekoragame.online/index-en.html</loc><xhtml:link rel="alternate" hreflang="pt-BR" href="https://ekoragame.online/"/><xhtml:link rel="alternate" hreflang="en-US" href="https://ekoragame.online/index-en.html"/><xhtml:link rel="alternate" hreflang="es-419" href="https://ekoragame.online/index-es.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ekoragame.online/"/></url>
+<url><loc>https://ekoragame.online/index-es.html</loc><xhtml:link rel="alternate" hreflang="pt-BR" href="https://ekoragame.online/"/><xhtml:link rel="alternate" hreflang="en-US" href="https://ekoragame.online/index-en.html"/><xhtml:link rel="alternate" hreflang="es-419" href="https://ekoragame.online/index-es.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ekoragame.online/"/></url>
+<url><loc>https://ekoragame.online/privacidade.html</loc></url>
+<url><loc>https://ekoragame.online/termos.html</loc></url>
+<url><loc>https://ekoragame.online/excluir-conta.html</loc></url>
+</urlset>
