@@ -1,9 +1,9 @@
 'use strict';
 (() => {
   const texts = {
-    pt_BR: ['pt-BR','Convite para a aventura','Um amigo espera por você.','Instale o EKORA pela Google Play. Seu convite será lido quando você abrir o jogo.','Instalar pela Google Play','Já instalei — abrir o jogo','Se o convite não aparecer, use no jogo o código enviado pelo seu amigo.','Privacidade','Este convite não pôde ser reconhecido. Você pode instalar e jogar normalmente.'],
-    en_US: ['en-US','An invitation to adventure','A friend is waiting for you.','Install EKORA from Google Play. Your invitation will be read when you open the game.','Install from Google Play','Already installed — open game',"If the invitation does not appear, enter your friend's code in the game.",'Privacy','This invitation could not be recognized. You can still install and play normally.'],
-    es_419: ['es-419','Una invitación a la aventura','Un amigo te espera.','Instala EKORA desde Google Play. La invitación se leerá al abrir el juego.','Instalar desde Google Play','Ya lo instalé — abrir el juego','Si no aparece la invitación, ingresa en el juego el código que te envió tu amigo.','Privacidad','No se pudo reconocer esta invitación. Puedes instalar y jugar normalmente.']
+    pt_BR: ['pt-BR','Venha jogar','EKORA está na Google Play.','Este link é de uma versão antiga. O EKORA agora funciona sem internet e não usa mais convites.','Instalar pela Google Play','Já instalei — abrir o jogo','É só instalar e jogar.','Privacidade','EKORA agora funciona sem internet e não usa mais convites.'],
+    en_US: ['en-US','Come and play','EKORA is on Google Play.','This link is from an older version. EKORA now works offline and no longer uses invitations.','Install from Google Play','Already installed — open game',"Just install and play.",'Privacy','EKORA now works offline and no longer uses invitations.'],
+    es_419: ['es-419','Ven a jugar','EKORA está en Google Play.','Este enlace es de una versión anterior. EKORA ahora funciona sin internet y ya no usa invitaciones.','Instalar desde Google Play','Ya lo instalé — abrir el juego','Solo instala y juega.','Privacidad','EKORA ahora funciona sin internet y ya no usa invitaciones.']
   };
   const params = new URLSearchParams(location.search);
   const requested = params.get('lang');
